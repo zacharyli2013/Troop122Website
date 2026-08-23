@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a8a6a"/>
+      <stop offset="100%" stop-color="#b8a886"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a6e4a"/>
+      <stop offset="100%" stop-color="#3a4a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <path d="M0 400 Q 200 350 500 380 Q 700 320 800 360 L 800 600 L 0 600 Z" fill="#6a7a5a" opacity="0.6"/>
+  <rect y="450" width="800" height="150" fill="url(#ground)"/>
+  <g fill="#2d4a2d">
+    <polygon points="100,450 140,350 180,450"/>
+    <polygon points="250,450 290,330 330,450"/>
+    <polygon points="500,450 540,360 580,450"/>
+    <polygon points="650,450 690,340 730,450"/>
+  </g>
+  <polygon points="350,480 400,420 450,480" fill="#c8b896" stroke="#8a7a5a" stroke-width="2"/>
+  <polygon points="370,480 400,420 430,480" fill="#b8a886" stroke="#8a7a5a" stroke-width="2"/>
+  <line x1="400" y1="420" x2="400" y2="480" stroke="#8a7a5a" stroke-width="2"/>
+  <circle cx="600" cy="100" r="40" fill="#e8dfc8" opacity="0.8"/>
+  <rect x="250" y="520" width="300" height="40" rx="3" fill="#2d4a2d" opacity="0.85"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#faf7f0">[ CAMPING PHOTO ]</text>
+</svg>
+</write_to_file>
+<task_progress>
+- [x] Create CSS design system (styles.css)
+- [x] Create JavaScript (main.js)
+- [ ] Create placeholder SVG images
+- [ ] Create index.html (Home)
+- [ ] Create about.html
+- [ ] Create calendar.html
+- [ ] Create news.html
+- [ ] Create photos.html
+- [ ] Create eagle-scouts.html
+- [ ] Create contact.html
+- [ ] Create join.html
+- [ ] Create resources/faq.html
+- [ ] Create resources/advancement.html
+- [ ] Create resources/uniform.html
+- [ ] Create resources/packing-lists.html
+- [ ] Verify links, responsiveness, accessibility
+</task_progress>
+</write_to_file>

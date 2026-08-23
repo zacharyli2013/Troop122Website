@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a9a7a"/>
+      <stop offset="100%" stop-color="#c9b896"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a6e4a"/>
+      <stop offset="100%" stop-color="#3a4a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <!-- Distant hills -->
+  <path d="M0 500 Q 400 420 800 480 Q 1200 400 1600 460 L 1600 900 L 0 900 Z" fill="#6a7a5a" opacity="0.6"/>
+  <path d="M0 600 Q 300 540 700 580 Q 1100 520 1600 560 L 1600 900 L 0 900 Z" fill="#4a5a3a" opacity="0.7"/>
+  <!-- Ground -->
+  <rect y="650" width="1600" height="250" fill="url(#ground)"/>
+  <!-- Trees -->
+  <g fill="#2d4a2d">
+    <polygon points="200,650 240,500 280,650"/>
+    <polygon points="300,650 340,480 380,650"/>
+    <polygon points="500,650 540,520 580,650"/>
+    <polygon points="700,650 740,460 780,650"/>
+    <polygon points="900,650 940,500 980,650"/>
+    <polygon points="1100,650 1140,480 1180,650"/>
+    <polygon points="1300,650 1340,520 1380,650"/>
+    <polygon points="1450,650 1490,490 1530,650"/>
+  </g>
+  <!-- Tent -->
+  <polygon points="800,700 850,620 900,700" fill="#c8b896" stroke="#8a7a5a" stroke-width="3"/>
+  <polygon points="820,700 850,620 880,700" fill="#b8a886" stroke="#8a7a5a" stroke-width="3"/>
+  <line x1="850" y1="620" x2="850" y2="700" stroke="#8a7a5a" stroke-width="2"/>
+  <!-- Sun -->
+  <circle cx="1200" cy="150" r="60" fill="#e8dfc8" opacity="0.8"/>
+  <!-- Label -->
+  <rect x="600" y="780" width="400" height="60" rx="4" fill="#2d4a2d" opacity="0.85"/>
+  <text x="800" y="815" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#faf7f0">[ TROOP PHOTO PLACEHOLDER ]</text>
+</svg>
+</write_to_file>
+<task_progress>
+- [x] Create CSS design system (styles.css)
+- [x] Create JavaScript (main.js)
+- [ ] Create placeholder SVG images
+- [ ] Create index.html (Home)
+- [ ] Create about.html
+- [ ] Create calendar.html
+- [ ] Create news.html
+- [ ] Create photos.html
+- [ ] Create eagle-scouts.html
+- [ ] Create contact.html
+- [ ] Create join.html
+- [ ] Create resources/faq.html
+- [ ] Create resources/advancement.html
+- [ ] Create resources/uniform.html
+- [ ] Create resources/packing-lists.html
+- [ ] Verify links, responsiveness, accessibility
+</task_progress>
+</write_to_file>

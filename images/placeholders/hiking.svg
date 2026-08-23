@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a8a9a"/>
+      <stop offset="100%" stop-color="#c9b896"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a6e4a"/>
+      <stop offset="100%" stop-color="#3a4a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Mountains -->
+  <polygon points="0,300 200,150 400,300" fill="#5a6e4a" opacity="0.7"/>
+  <polygon points="300,300 500,120 700,300" fill="#4a5a3a" opacity="0.7"/>
+  <polygon points="500,300 750,180 800,300" fill="#5a6e4a" opacity="0.6"/>
+  <rect y="400" width="800" height="200" fill="url(#ground)"/>
+  <!-- Trail -->
+  <path d="M0 550 Q 200 500 400 450 Q 600 400 800 350" fill="none" stroke="#8a7a5a" stroke-width="8" stroke-dasharray="20,10"/>
+  <!-- Trees -->
+  <g fill="#2d4a2d">
+    <polygon points="50,400 90,300 130,400"/>
+    <polygon points="200,400 240,320 280,400"/>
+    <polygon points="600,400 640,310 680,400"/>
+    <polygon points="700,400 740,330 780,400"/>
+  </g>
+  <!-- Hiker silhouette -->
+  <circle cx="400" cy="420" r="12" fill="#2b2b2b"/>
+  <line x1="400" y1="432" x2="400" y2="470" stroke="#2b2b2b" stroke-width="6"/>
+  <line x1="400" y1="440" x2="380" y2="470" stroke="#2b2b2b" stroke-width="5"/>
+  <line x1="400" y1="440" x2="420" y2="470" stroke="#2b2b2b" stroke-width="5"/>
+  <line x1="400" y1="420" x2="390" y2="410" stroke="#2b2b2b" stroke-width="4"/>
+  <rect x="250" y="520" width="300" height="40" rx="3" fill="#2d4a2d" opacity="0.85"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#faf7f0">[ HIKING PHOTO ]</text>
+</svg>
+</write_to_file>
+<task_progress>
+- [x] Create CSS design system (styles.css)
+- [x] Create JavaScript (main.js)
+- [ ] Create placeholder SVG images
+- [ ] Create index.html (Home)
+- [ ] Create about.html
+- [ ] Create calendar.html
+- [ ] Create news.html
+- [ ] Create photos.html
+- [ ] Create eagle-scouts.html
+- [ ] Create contact.html
+- [ ] Create join.html
+- [ ] Create resources/faq.html
+- [ ] Create resources/advancement.html
+- [ ] Create resources/uniform.html
+- [ ] Create resources/packing-lists.html
+- [ ] Verify links, responsiveness, accessibility
+</task_progress>
+</write_to_file>
