@@ -751,16 +751,11 @@ p {
   /*opacity: 1;*/
 }
 
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(47, 74, 46, 0.85),
-    rgba(47, 74, 46, 0.95)
-  );
-  z-index: 1;
-}
+/* The green overlay that used to darken the hero photo has been
+   removed so the full-bleed troop photo is clearly visible. If you
+   ever need a subtle scrim behind the hero text for readability,
+   you can add a <div class="hero-overlay"></div> back and restore
+   this rule. */
 
 .hero-content {
   position: relative;
@@ -1040,12 +1035,46 @@ p {
    12. CONTENT BLOCKS (interior pages)
    ============================================================ */
 .page-header {
+  position: relative;
   background-color: var(--color-forest);
   color: var(--color-white);
   padding: var(--space-lg) 0;
+  overflow: hidden;
+}
+
+/* Optional banner photo at the top of each interior page.
+   To add a page-specific photo, include this inside the
+   <section class="page-header"> element:
+     <div class="page-header-image">
+       <img src="images/your-photo.jpg" alt="">
+     </div>
+     <div class="page-header-overlay"></div>
+   Swap "images/your-photo.jpg" for a real photo (use a different
+   photo on each page if you like). */
+.page-header-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.page-header-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Subtle dark scrim keeps the white heading text readable over a
+   photo. Adjust the alpha value (0.55) higher/lower to taste. */
+.page-header-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 53, 32, 0.55);
+  z-index: 1;
 }
 
 .page-header .container {
+  position: relative;
+  z-index: 2;
   max-width: var(--container-max);
 }
 
