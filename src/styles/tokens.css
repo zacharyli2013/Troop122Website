@@ -1,0 +1,55 @@
+/* Troop 122 — Campfire Field Guide design tokens
+   Values are sourced from design/03-visual-identity.md. */
+:root {
+  /* Spruce (structure) */
+  --spruce-950: #0a1a15;
+  --spruce-900: #10261f;
+  --spruce-800: #16382b;
+  --spruce-700: #24513b;
+  --moss-600: #4b6b52;
+
+  /* Warm accents */
+  --ember-600: #b94a18;
+  --ember-700: #aa4315; /* accent text on Paper 100 (5.03:1) */
+  --ember-500: #d86527;
+  --gold-500: #e4a83a;
+  --gold-300: #f2c879;
+
+  /* Paper and ink */
+  --paper-25: #fdfbf6;
+  --paper-50: #faf6ec;
+  --paper-100: #f2ebdd;
+  --sand-200: #e3d5bc;
+  --white: #ffffff;
+  --ink: #17211c;
+  --stone-700: #48544d;
+
+  /* States */
+  --focus-blue: #0b6e99;
+  --error: #a4262c;
+
+  /* Type */
+  --font-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+
+  /* Layout */
+  --content-max: 1200px;
+  --gutter: 20px;
+  --header-h: 64px;
+  --utility-h: 0px;
+  --radius: 4px;
+  --header-shadow: 0 3px 12px rgba(10, 26, 21, 0.24);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 72px;
+    --utility-h: 36px;
+  }
+}

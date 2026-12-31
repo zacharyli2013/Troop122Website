@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://troop122.org/sitemap.xml
